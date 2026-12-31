@@ -1,177 +1,746 @@
-<!DOCTYPE HTML>
-<!--
-	Hyperspace by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Yu-Pei Liang</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!doctype html>
+<!-- Adapted from Hyperspace by HTML5 UP, html5up.net | @ajlkn
+     CCA 3.0 license (html5up.net/license) -->
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>梁郁珮 Yu-Pei Liang | 國立成功大學資訊工程學系</title>
+<meta name="description" content="梁郁珮，國立成功大學資訊工程學系助理教授。研究領域涵蓋新興非揮發性記憶體、儲存系統、嵌入式系統等軟硬體整合研究。">
+<style>
+:root{--nav:clamp(228px,19vw,300px);--ink:#211f40;--muted:#605e76;--purple:#5346ae;--rule:#e1dfee;--soft:#f7f7fc}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:16px/1.8 "Segoe UI",Arial,"PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}
+h1,h2,h3{line-height:1.42;text-wrap:pretty}
+a{color:var(--purple);text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #d99736;outline-offset:4px}
+[hidden]{display:none!important}
+#sidebar{position:fixed;inset:0 auto 0 0;width:var(--nav);background:#2c264e;color:white;padding:clamp(23px,2.6vw,42px);display:flex;flex-direction:column;overflow:auto;z-index:2}
+.brand{display:flex;align-items:center;gap:12px;letter-spacing:.12em;font-size:.85rem;font-weight:bold}
+#sidebar a{color:inherit;text-decoration:none}
+nav{margin:auto 0;padding:40px 0}
+nav a{display:block;line-height:1.6;padding:15px 0 15px 20px;color:#d3cfea!important;border-left:2px solid #4b456b;font-weight:600;letter-spacing:.09em}
+nav span{display:block;font-size:.79rem;letter-spacing:.03em;font-weight:400;color:#b7b2d3}
+nav a[aria-current],nav a:hover{color:white!important;border-color:#f0ce91}
+nav a[aria-current] span{color:#f0ce91}
+.footname{color:#c3bddf;font:italic 1.22rem Georgia,serif}
+main,footer{margin-left:var(--nav)}
+.inner{width:min(88%,1050px);margin:auto;padding:60px 0}
+#intro{background:linear-gradient(115deg,#f8f7ff,#eeecfd);border-bottom:1px solid var(--rule)}
+#intro .inner{display:grid;grid-template-columns:1fr 34%;gap:3%;align-items:center;padding-block:clamp(52px,5.5vw,92px)}
+.visual{grid-column:2;grid-row:1;display:grid;place-items:center}
+.art,.portrait{width:100%;display:block;grid-area:1/1}
+.portrait{max-width:286px;aspect-ratio:4/5;object-fit:cover;object-position:top center;border-radius:5px;box-shadow:12px 12px #dedbf6}
+.portrait:not([hidden]) + .art{display:none}
+.role{color:var(--purple);font-weight:600;letter-spacing:.085em;font-size:.91rem;display:flex;align-items:center;gap:10px}
+.role:before{content:"";width:28px;height:2px;background:var(--purple)}
+h1{font-size:clamp(2.5rem,4vw,3.9rem);letter-spacing:.05em;margin:12px 0 6px}
+h1 span{font:normal .77em Georgia,"Times New Roman",serif;letter-spacing:-.036em;white-space:nowrap;margin-left:.18em}
+.affiliation{font-size:1.22rem;font-weight:600;letter-spacing:.04em}
+.bio{margin-top:24px;color:#48475f}
+.bio p+p{margin-top:12px}
+.mail{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;margin-top:24px}
+.mail:hover{text-decoration:underline}
+h2{font-size:1.84rem;margin-bottom:26px;letter-spacing:.04em}
+h2 span{font:normal 1.48rem Georgia,serif;letter-spacing:0;color:var(--purple);margin-left:.45em}
+h3{font-size:1.13rem}
+#one .inner{padding-top:48px}
+.tools{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.filters{display:flex;gap:3px;background:#f1f0f8;padding:4px;border-radius:8px}
+button{border:0;background:transparent;padding:6px 16px;border-radius:6px;font-weight:600;font-size:.91rem}
+button:hover{background:#e2dff5}
+button[aria-pressed=true]{color:white;background:var(--purple)}
+input{width:clamp(245px,24vw,330px);max-width:100%;padding:8px 12px 8px 39px;border:1px solid #c4c2d5;border-radius:7px;background:transparent;font-size:.94rem}
+.search{position:relative;max-width:100%}
+.search svg{position:absolute;left:12px;top:14px;color:var(--muted);pointer-events:none}
+.note{font-size:.86rem;color:var(--muted);margin-bottom:6px}
+#papers{list-style:none}
+#papers li,.timeline li{display:grid;grid-template-columns:78px 1fr;gap:20px;border-top:1px solid var(--rule);padding:22px 0}
+#papers li{line-height:1.55}
+.stamp,.timeline span{color:var(--purple);font-weight:650;font-variant-numeric:tabular-nums}
+.stamp{font-size:1.1rem}
+small{display:block;font-size:.86rem;font-weight:400;color:var(--muted)}
+#papers h3{font:600 1.11rem/1.4 "Segoe UI",Arial,sans-serif;letter-spacing:-.012em}
+#papers p{font-size:.94rem;margin-top:6px;color:var(--muted)}
+#papers b,sup{color:var(--ink)}
+sup{line-height:0}
+#papers .venue{color:var(--purple);font-size:.9rem}
+.award{display:inline-block;background:#fff1d3;color:#825016;font-size:.8rem;font-weight:600;padding:1px 7px;border-radius:3px;text-decoration:none}
+#more{display:block;margin:18px auto 0;color:var(--purple);border:1px solid #bfbade;padding:9px 25px}
+#projects,#service{background:var(--soft)}
+.timeline{list-style:none}
+.timeline li{padding:13px 0}
+#projects .timeline li{grid-template-columns:156px 1fr}
+#service .timeline li{grid-template-columns:112px 1fr}
+#projects h3,#service h3{margin:30px 0 14px}
+details{border-top:1px solid #d9d6e8;margin-top:26px}
+summary{font-weight:600;color:var(--purple);padding:16px 0;cursor:pointer}
+#three{background:#49418c;color:white}
+#three a,#three h2 span{color:white}
+#three p{margin-top:10px}
+footer{background:#342f64;color:#d3cfea;font-size:.83rem}
+footer .inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:22px 0}
+footer a{color:inherit}
+@media(max-width:1030px){
+  #sidebar{position:sticky;top:0;width:100%;padding:0 4%;flex-direction:row;justify-content:space-between;align-items:center}
+  .footname,nav span{display:none}
+  nav{display:flex;gap:22px;padding:0}
+  nav a{display:block;border:0;border-bottom:3px solid transparent;font-size:.92rem;letter-spacing:0;padding:17px 0 14px}
+  main,footer{margin:0}
+  section{scroll-margin-top:62px}
+}
+@media(max-width:780px){
+  .brand{display:none}
+  nav{width:100%;gap:0;justify-content:space-between}
+  #intro .inner{grid-template-columns:1fr 27%;gap:0}
+  #intro .bio,#intro .mail{grid-column:1/-1}
+  .profile{display:contents}
+  .heading{grid-column:1}
+  .visual{grid-column:2}
+  h1 span{display:block;margin:0}
+  .tools{align-items:stretch}
+  input,.search{width:100%}
+}
+@media(max-width:580px){
+  nav a{font-size:.86rem}
+  .wide{display:none}
+  .inner,#one .inner,#intro .inner{padding-block:36px;width:89%}
+  #intro .inner{grid-template-columns:1fr 32%}
+  .role{font-size:.75rem;letter-spacing:0;gap:5px}
+  .role:before{width:12px}
+  h1{font-size:2.18rem}
+  h1 span{font-size:1.66rem;margin:3px 0 11px}
+  .affiliation{font-size:.95rem;letter-spacing:0}
+  .bio{margin-top:18px;font-size:.95rem}
+  h2{font-size:1.5rem;margin-bottom:20px}
+  h2 span{font-size:1.22rem}
+  .filters{width:100%}
+  .filters button{flex:auto;padding:6px 3px;font-size:.88rem}
+  #papers li,#projects .timeline li,#service .timeline li{display:block;padding:16px 0}
+  .stamp{display:flex;align-items:center;gap:10px;font-size:1rem;margin-bottom:6px}
+  #papers h3{font-size:1.04rem}
+  .timeline li{grid-template-columns:46px 1fr;gap:10px}
+  #service .timeline span,#projects .timeline span{font-size:.9rem}
+  .visual{align-self:center}
+  .portrait{box-shadow:5px 5px #dedbf6}
+  .mail{margin-top:16px}
+}
+@media(max-width:380px){.role:before{display:none}.affiliation{font-size:.83rem}.role{font-size:.71rem}}
+@media print{
+  #sidebar,.tools,#more,footer,.visual,#result{display:none!important}
+  main{margin:0}
+  .inner,#intro .inner{display:block;width:100%;padding:15px 0}
+  #papers li[hidden]{display:grid!important}
+  li{break-inside:avoid}
+  #three,#three a,#three h2 span{color:var(--ink)}
+}
+</style>
+</head>
+<body>
+<header id="sidebar">
+  <a class="brand" href="#intro" lang="en">
+    <svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+      <path d="M2 11 18 3 34 11 18 19Z" stroke="#f1d294"/><path d="M2 18 18 26 34 18M2 25 18 33 34 25" stroke="#d1cbff"/>
+    </svg>NCKU CSIE
+  </a>
+  <nav aria-label="主要選單">
+    <a href="#intro" aria-current="location">個人簡介<span lang="en">About</span></a>
+    <a href="#one">著作目錄<span lang="en">Publications</span></a>
+    <a href="#projects"><b class="wide" style="font-weight:inherit">研究</b>計畫<span lang="en">Projects</span></a>
+    <a href="#two">榮譽<span lang="en">Honors</span></a>
+    <a href="#service"><b class="wide" style="font-weight:inherit">學術</b>服務<span lang="en">Service</span></a>
+    <a href="#three">聯絡<span lang="en">Contact</span></a>
+  </nav>
+  <div class="footname" lang="en">Yu-Pei Liang</div>
+</header>
+<main id="wrapper">
+  <section id="intro">
+    <div class="inner">
+      <div class="profile">
+        <div class="heading">
+          <div class="role">助理教授 Assistant Professor</div>
+          <h1>梁郁珮 <span lang="en">Yu-Pei Liang</span></h1>
+          <p class="affiliation">國立成功大學資訊工程學系</p>
+        </div>
+        <div class="bio">
+          <p>梁郁珮博士2020年3月於國立清華大學資訊工程學系取得資訊工程博士學位，目前任教於國立成功大學資訊工程學系(2026年加入)。博士畢業後梁博士加入中央研究院資訊科學所擔任博士後研究員，並於2022/2-2026/7於國立中正大學資訊工程學系擔任助理教授,其研究興趣包含新興記憶體與儲存技術之系統、演算法、資料結構優化，以及嵌入式系統、大型儲存系統等效能、安全性、可靠性之設計與優化。
+歡迎對新興儲存技術及系統有興趣之同學加入本實驗室</p>
+        </div>
+        <a class="mail" href="mailto:ypliang@gs.ncku.edu.tw">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>ypliang@gs.ncku.edu.tw</a>
+      </div>
+      <div class="visual">
+        <img class="portrait" src="images/pic.JPG" alt="梁郁珮" hidden onload="this.hidden=false">
+        <svg class="art" viewBox="0 0 380 330" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lid" x1="0" y1="0" x2="1" y2=".85">
+      <stop stop-color="#bfb7ff"/><stop offset="1" stop-color="#7369d9"/>
+    </linearGradient>
+    <linearGradient id="edge"><stop stop-color="#6a5bc2"/><stop offset="1" stop-color="#3e348e"/></linearGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="16" height="16" rx="1.6" fill="#fff" fill-opacity=".29" stroke="#fff" stroke-opacity=".55"/>
+    </pattern>
+    <g id="slab" stroke-linejoin="round" stroke-width="1.4">
+      <path d="M54 103 190 178 326 103V116L190 191 54 116Z" fill="url(#edge)" stroke="#5143a7"/>
+      <path d="M54 103 190 28 326 103 190 178Z" fill="url(#lid)" stroke="#5245aa"/>
+      <path d="M54 103 190 178 326 103M190 178V191" stroke="#e7dfff"/>
+      <g transform="matrix(.85 .469 -.85 .469 190 35.5)">
+        <rect width="144" height="144" fill="url(#grid)"/>
+        <path d="M1 73h16v16H1zM91 19h16v16H91zM109 109h16v16h-16z" fill="#fadd9b"/>
+        <path d="M55 37h16v16H55zM37 109h16v16H37zM109 73h16v16H109z" fill="#6051bd"/>
+      </g>
+    </g>
+    <g id="traces" stroke="currentColor" stroke-width="1.1">
+      <path d="m111 222-58 32H15m121-19-55 31v24m94-42-31 18v40M95 194l-43 24H21M90 165l-67 37M117 86 62 55V25m82 42L101 43H73"/>
+      <g fill="currentColor"><circle cx="15" cy="254" r="3"/><circle cx="81" cy="290" r="3"/><circle cx="144" cy="306" r="3"/><circle cx="21" cy="218" r="3"/><circle cx="23" cy="202" r="3"/><circle cx="62" cy="25" r="3"/><circle cx="73" cy="43" r="3"/></g>
+    </g>
+  </defs>
+  <g color="#a59bdf"><use href="#traces"/><use href="#traces" transform="translate(380 0) scale(-1 1)"/></g>
+  <path d="M48 220 190 141 332 220 190 299Z" fill="#dcd9f8"/>
+  <use href="#slab" y="94"/><use href="#slab" y="47"/><use href="#slab"/>
+  <path d="M54 116V197M326 116V197M190 191V273" stroke="#5447ab" stroke-dasharray="3 4"/>
+</svg>
 
-		<!-- Sidebar -->
-			<section id="sidebar">
-				<div class="inner">
-					<nav>
-						<ul>
-							<li><a href="#intro">簡要自傳 About me</a></li>
-							<li><a href="#one">著作目錄 Publication</a></li>
-							<li><a href="#two">榮譽 Honors</a></li>
-							<li><a href="#three">聯絡方式 Get in touch</a></li>
-						</ul>
-					</nav>
-				</div>
-			</section>
-
-		<!-- Wrapper -->
-			<div id="wrapper">
-
-				<!-- Intro -->
-					<section id="intro" class="wrapper style2 spotlights">
-						<section>
-							<a href="#" class="image"><img src="images/pic.JPG" alt="" data-position="top center" /></a>
-							<div class="content">
-								<div class="inner">
-								<!--	<p> 2024 專題生招生事宜
-										2024/10/15 已開始招收專題生，對本實驗室專題有興趣的同學可以寄信給老師！
-									</p>-->
-									<h2>梁郁珮 Yu-Pei Liang</h2>
-									<p>梁郁珮博士2020年3月於國立清華大學資訊工程學系取得資訊工程博士學位，目前任教於國立中正大學資訊工程學系(2022年加入)。博士畢業後梁博士加入中央研究院資訊科學所擔任博士後研究員，其研究興趣包含新興記憶體與儲存技術之系統、演算法、資料結構優化，以及嵌入式系統、大型儲存系統等效能、安全性、可靠性之設計與優化。
-歡迎對新興儲存技術及系統有興趣之同學加入本實驗室！</p>
-									<ul class="actions">
-									<li><a href="#one" class="button scrolly">Learn more</a></li>
-									</ul>
-								</div>
-							</div>
-						</section>
-						
-					</section>
-
-				<!-- One -->
-					<section id="one" class="wrapper style1 fullscreen fade-up">
-						<section>
-								<div class="content">
-								<div class="inner">
-									<h2>Publication list</h2>
-									<h3>Journal paper</h3>
-									<ol>
-									  <li>Yi-Han Lien, Yen-Ting Chen, Yuan-Hao Chang, <b>Yu-Pei Liang</b>, and Wei-Kuan Shih "FSIMR: File-system-aware Data Management for Interlaced Magnetic Recording," accepted and to appear on ACM Transactions on Embedded Computing Systems (TECS)									  </li>
-									  <li>Chung, Ching-Che, <b>Yu-Pei Liang</b>, and Hong-Jin Jiang, “CNN Hardware Accelerator for Real-Time Bearing Fault Diagnosis,” Sensors 23.13 (2023): 5897. </li>
-									  <li><b>Yu-Pei Liang</b>, Tseng-Yi Chen, Yuan-Hao Chang, Yi-Da Huang, and Wei-Kuan Shih, "Planting Fast-growing Forest by Leveraging the Asymmetric Read/Write Latency of NVRAM-based Systems," accepted and to appear on IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD). </li>
-									  <li>I-Ju Wang, <b>Yu-Pei Liang</b>, Tseng-Yi Chen, Yuan-Hao Chang, Po-Chun Chen, Hsin-Wen Wei, Wei-Kuan Shih, “Enabling Write-reduction Multiversion Scheme with Efficient Dual-range Query over NVRAM,” IEEE Trans. Very Large Scale Integr. Syst. 29(6): 1244-1256 (2021)</li>
-									  <li><b>Yu-Pei Liang</b>, Shuo-Han Chen, Yuan-Hao Chang, Yun-Fei Liu, Hsin-Wen Wei, Wei-Kuan Shih “A cache consolidation design of MLC STT-RAM for energy efficiency enhancement on cyber-physical systems” ACM SIGAPP Applied Computing ReviewVolume 21Issue 1March 2021 pp 37–49</li>
-									  <li>Chih-Hsuan Chen, Shuo-Han Chen, Tseng-Yi Chen, <b>Yu-Pei Liang</b>, Wei-kuan Shih, Tsan-sheng Hsu. “Facilitating External Merge Sort on SMR-based Large-Scale Storage Systems,” Future Generation Computer Systems 116 (2021): 333-348.</li>
-									  <li><b>Yu-Pei Liang</b>, Tseng-Yi Chen, Yuan-Hao Chang, Shuo-Han Chen, Hsin-Wen Wei and Wei-Kuan Shih. “B*-sort: Enabling Write-once Sorting Algorithm for Byte-addressable Non-volatile Memory,” IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), volume 39, number 12, pages 4549-4562, December 2020.</li>
-									  <li>Yi-Jing Chuang, Shuo-Han Chen, Yuan-Hao Chang, <b>Yu-Pei Liang</b>, Hsin-Wen Wei, and Wei-Kuan Shih, “DSTL: A Demand-based Shingled Translation Layer for Enabling Adaptive Address Mapping on SMR Drives,” ACM Transactions on Embedded Computing Systems (TECS), volume 19, number 4, pages 25:1-25:21, July 2020.</li>
-									  <li><b>Yu-Pei Liang</b>, Tseng-Yi Chen, Yuan-Hao Chang, Shuo-Han Chen, Kam-Yiu Lam, Wei-Hsin Li, and Wei-Kuan Shih, “Enabling Sequential-write-constrained B+-tree Index Scheme to Upgrade Shingled Magnetic Recording Storage Performance,” ACM Transactions on Embedded Computing Systems (TECS), volume 18, number 
-5s, pages 66:1-66:20, October 2019, (Integrated with ACM/IEEE CODES+ISSS'19)
-</li>
-									  <li><b>Yu-Pei Liang</b>, Shuo-Han Chen, Yuan-Hao Chang, Yong-Chin Lin, Hsin-Wen Wei, and Wei-Kuan Shih, “Mitigating Write Amplification Issue for SMR Drives via the Design of Sequential-Write-Constrained Cache Management,” Elsevier Journal of Systems Architecture (JSA), 99, 101634.</li>
-									  <li>Shuo-Han Chen, Yuan-Hao Chang, <b>Yu-Pei Liang</b>, Hsin-Wen Wei, and Wei-Kuan Shih, "An Erase Efficiency Boosting Strategy for 3D Charge Trap NAND Flash," IEEE Transactions on Computers (TC), volume 67, number 9, pages 1246-1258, September 2018.</li>
-									</ol> 
-									<h3>Conference paper</h3>
-									<ol>
-										<li>Yi Syuan Lin, <b>Yu-Pei Liang</b>, Yu-Shan Yen, Yen-Ting Chen, Wei-Kuan Shih, Yuan-Hao Chang, “Adaptive Mode-Switching for Write-amplification Reduction of SMR Disks,” The 20th International SoC Conference (ISOCC 2023), Oct. 25-29, 2023</li>
-										<li>Kai-Ting Weng, Yun-Shan Hsieh, Yen-Ting Chen, <b>Yu-Pei Liang</b>, Yuan-Hao Chang, Po-Chun Huang, and Wei-Kuan Shih, "HF-Dedupe: Hierarchical Fingerprint Scheme for High Efficiency Data Deduplication on Flash-based Storage Systems," ACM/IEEE International Conference on Computer-Aided Design (ICCAD), San Francisco, California, USA, Oct. 29 - Nov. 2, 2023.</li>
-										<li>Yi-Han Lien, Yen-Ting Chen, Yuan-Hao Chang, <b>Yu-Pei Liang</b>, and Wei-Kuan Shih, "FSIMR: File-system-aware Data Management for Interlaced Magnetic Recording," ACM/IEEE International Conference on Hardware/Software Codesign and System Synthesis (CODES+ISSS), Germany, Sep. 17-22, 2023. (Journal Track, Integrated with ACM TECS)</li>
-										<li>Yong-Cheng Liao, Shuo-Han Chen, Yuan-Hao Chang, and <b>Yu-Pei Liang</b>, "Sky-NN: Enabling Efficient Neural Network Data Processing with Skyrmion Racetrack Memory," ACM/IEEE International Symposium on Low Power Electronics and Design (ISLPED), Vienna, Austria, Aug. 7-8, 2023. </li>
-										<li>Ching-Che Chung, <b>Yu-Pei Liang</b>, and Jo-Chen Huang, “Lightweight CNN hardware accelerator using the ternary quantization method for fault diagnosis of CNC machinery,” in Proceedings of IEEE International Conference on Consumer Electronics – Taiwan (ICCE-TW), Taiwan, Jul. 2023.</li>
-										<li>Ching-Che Chung, <b>Yu-Pei Liang</b>, Ya-Ching Chang, and Chen-Ming Chang, “A binary weight convolutional neural network hardware accelerator for analysis faults of the CNC machinery on FPGA,” in Proceedings of International VLSI Symposium on Technology, Systems and Applications (VLSITSADAT), Taiwan, Apr. 2023.</li>
-										<li>Syue-Wei Lu, Shuo-Han Chen, <b>Yu-Pei Liang</b>, Yuan-Hao Chang, Kang Wang, Tseng-Yi Chen, and Wei-Kuan Shih, "Skyrmion Vault: Maximizing Skyrmion Lifespan for Enabling Low-Power Skyrmion Racetrack Memory," ACM/IEEE Asia and South Pacific Design Automation Conference (ASP-DAC), Tokyo, Japan, Jan. 16-19, 2023.</li>
-										<li>Yu-Cheng Lin, <b>Yu-Pei Liang</b>, Tseng-Yi Chen, Yuan-Hao Chang, Shuo-Han Chen, and Wei-Kuan Shih, "On Minimizing the Read Latency of Flash Memory to Preserve Inter-tree Locality in Random Forest," ACM/IEEE International Conference on Computer-Aided Design (ICCAD), San Diego, California, USA, Oct. 30 - Nov. 3, 2022.</li>
-										<li>Hung-Yu Lin, <b>Yu-Pei Liang</b>, Shuo-Han Chen, Yuan-Hao Chang, Tseng-Yi Chen, and Wei-Kuan Shih, "Minimizing Age-of-Information of NVRAM-based Intermittent Systems," IEEE Nonvolatile Memory Systems and Applications Symposium (NVMSA), Taipei, Taiwan, Aug. 23-25, 2022.</li>
-										<li>Yen-Ting Chen, Han-Xiang Liu, Yuan-Hao Chang, <b>Yu-Pei Liang</b>, and Wei-Kuan Shih, "SACS: A Self-Adaptive Checkpointing Strategy for Microkernel-Based Intermittent Systems" ACM/IEEE International Symposium on Low Power Electronics and Design (ISLPED), Boston, MA, USA, Aug. 1-3, 2022.</li>
-										<li>Ya-Hui Yang, <b>Yu-Pei Liang</b>, Cheng-Hsiang Tseng, Shuo-Han Chen, "Exploring Skyrimon Racetrack Memory for High Performance Full-Nonvolatile FTL," 10th Non-Volatile Memory Systems and Applications Symposium (NVMSA), Virtual Conference, Aug. 19-21, 2021. </li>
-										<li><b>Yu-Pei Liang</b>, Yung-Han Hsu, Tseng-Yi Chen, Shuo-Han Chen, Hsin-Wen Wei, Tsan-sheng Hsu, Wei-Kuan Shih, “Eco-feller: Minimizing the Energy Consumption of Random Forest Algorithm by an Eco-pruning Strategy over MLC NVRAM,” In: 2021 58th ACM/IEEE Design Automation Conference (DAC). IEEE, 2021. p. 649-654. (Top Conference) </li>
-										<li><b>Yu-Pei Liang</b>, Yu-Ting Fang, Shuo-Han Chen, Yen-Ting Chen, Tseng-Yi Chen, Wei-Lin Wang, Wei-Kuan Shih, Yuan-Hao Chang, "Brief Industry Paper: An Energy-Reduction On-Chip Memory Management for Intermittent Systems," The 27th IEEE Real-Time and Embedded Technology and Applications Symposium(RTAS'21). (Top Conference)</li>
-										<li>Ping-Xiang Chen, Shuo-Han Chen, Yuan-Hao Chang, <b>Yu-Pei Liang</b>, Wei-Kuan Shih, “Facilitating the Efficiency of Secure File Data and Metadata Deletion on SMR-based Ext4 File System,” ASP-DAC 2021: 728-733</li>
-										<li><b>Yu-Pei Liang</b>, Tseng-Yi Chen, Ching-Ho Chi, Hsin-Wen Wei, and Wei-Kuan Shih, "Enabling a B+-tree-based Data Management Scheme for Key-value Store over SMR-based SSHD," ACM/IEEE Design Automation Conference (DAC), July 2020.</li> 
-										<li>Shuo-Han Chen, <b>Yu-Pei Liang</b>, Yuan-Hao Chang, Yun-Fei Liu, Chun-Feng Wu, Hsin-Wen Wei, and Wei-Kuan Shih, "Reinforcing the Energy Efficiency of Cyber-Physical Systems via Direct and Split Cache Consolidation on MLC STT-RAM," ACM Symposium on Applied Computing (SAC), March 2020.</li>
-										<li>Shuo-Han Chen, <b>Yu-Pei Liang</b>, Yuan-Hao Chang, Hsin-Wen Wei and Wei-Kuan Shih, "Boosting the Profitability of NVRAM-based Storage Devices via the Concept of Dual-Chunking Data Deduplication," ACM/IEEE Asia and South Pacific Design Automation Conference (ASP-DAC), January 2020.</li>
-										<li><b>Yu-Pei Liang</b>, Tseng-Yi Chen, Yuan-Hao Chang, Shuo-Han Chen, Kam-Yiu Lam, Wei-Hsin Li, and Wei-Kuan Shih, "Enabling Sequential-write-constrained B+-tree Index Scheme to Upgrade Shingled Magnetic Recording Storage Performance," ACM/IEEE International Conference on Hardware/Software Codesign and System Synthesis (CODES+ISSS), October 2019, (Top Conference)</li>
-										<li><b>Yu-Pei Liang</b>, Tseng-Yi Chen, Yuan-Hao Chang, Shuo-Han Chen, Pei-Yu Chen and Wei-Kuan Shih. Rethinking Last-level-cache Write-back Strategy for MLC STT-RAM Main Memory with Asymmetric Write Energy. (2019, Jul) 2019 ACM/IEEE International Symposium on Low Power Electronics and Design. (ISLPED 2019) (Top Conference)</li>
-										<li><b>Yu-Pei Liang</b>, Min-Hong Shen, Yi-Han Lien, Wei-Kuan Shih (2019, Feb). Facilitate External Sorting for Large-scale Storage On Shingled Magnetic Recording Drives. Future of Information and Communications Conference. (FICC 2019)</li>
-										<li><b>Yu-Pei Liang</b>, Shuo-Han Chen, Yi-Han Lien, Tseng-Yi Chen, Heng-Yin Chen, Wei-Kuan Shih (2017, Nov). Enabling High-Resolution Video Support for the Next-Generation Internet-Connected Display. 2017 IEEE Cyber Science and Technology Congress (CyberSciTech 2017). </li>
-										<li>Shuo-Han Chen, <b>Yu-Pei Liang</b>, Chi-Heng Lee, I-Ju Wang, Wei-Kuan Shih (2017, Feb). Demo Abstract: A Wireless Sensor Network Simulator Focuses on Imitating Wireless Charging Vehicle. The 16th International Conference on Information Processing in Sensor Networks (IPSN'17) , Pittsburgh, Pennsylvania, USA. </li>
-										<li>Shuo-Han Chen, <b>Yu-Pei Liang</b>, Yen-Ting Chen, Pei-Yu Chen, Heng-Yin Chen, Wei-Kuan Shih (2017, Feb). Folding State Recognition for Multi-Foldable Mobile Devices . IEEE SoutheastCon 2017, Charlotte, NC, USA. </li>
-										<li>Shuo-Han Chen, Yen-Ting Chen, <b>Yu-Pei Liang</b>, Yong-Ching Lin, Heng-Yin Chen, Wei-Kuan Shih (2016, Aug). Improving the Local Disk Cover Algorithm for Placing Relay Nodes in a Wireless Sensor Network. The 2016 International Conference on Collaboration Technologies and Systems (CTS 2016). </li>
-									</ol>
-								</div>
-								<li><a href="#two" class="button scrolly">Learn more</a></li>
-							</div>
-						</section>
-
-				<!-- Two -->
-					<section id="two" class="wrapper style3 fade-up">
-						<div class="inner">
-							<h2>Honors</h2>
-							<ol>
-							<li>2021 科技部博士後研究人員學術研究獎</li>
-							<li>2020 IEEE Taipei Section 台北分會 博士論文獎 </li>
-							<li>2020 台灣電機電子工程學會TIEEE 博士論文獎佳作</li>
-							<li>2020 IICM 資訊學會 2020年最佳碩、博士論文獎 佳作</li>
-							<li>2020 獲推薦109年度「中華民國斐陶斐榮譽學會」新榮譽會員</li>
-							<li>2019 獲國立清華大學國際訪問獎</li>
-							<li>2017 獲經濟部搶鮮大賽 系統整合組 優選</li>
-							<li>2017 獲國立清華大學校長獎學金</li>
-							<li>2016 獲經濟部搶鮮大賽 系統整合組 優選</li>
-							</ol>
-						</div>
-					</section>
-
-				<!-- Three -->
-					<section id="three" class="wrapper style1 fade-up">
-						<div class="inner">
-							<h2>Get in touch</h2>
-							<div class="split style1">
-								<section>
-									<ul class="contact">
-										<li>
-											<h3>Address</h3>
-											<span>621301嘉義縣民雄鄉大學路一段168號 資訊工程學系<br /></span>
-										</li>
-										<li>
-											<h3>Email</h3>
-											<a href="#">ypliang@cs.ccu.edu.tw</a>
-											<h3>Office Hour</h3>
-											<span>請先來信預約</span>
-										</li>
-										<!--<li>
-											<h3>Phone</h3>
-											<span>(000) 000-0000</span>
-										</li>-->
-										
-									</ul>
-								</section>
-							</div>
-						</div>
-					</section>
-
-			</div>
-
-		<!-- Footer -->
-			<footer id="footer" class="wrapper style1-alt">
-				<div class="inner">
-					<ul class="menu">
-						<li>&copy; Untitled. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-					</ul>
-				</div>
-			</footer>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+      </div>
+    </div>
+  </section>
+  <section id="one">
+    <div class="inner">
+      <h2>著作目錄 <span lang="en">Publications</span></h2>
+      <div class="tools" hidden>
+        <div class="filters" role="group" aria-label="著作類別">
+          <button data-kind="all" aria-pressed="true">全部 55</button>
+          <button data-kind="j" aria-pressed="false">期刊 18</button>
+          <button data-kind="c" aria-pressed="false">研討會 37</button>
+        </div>
+        <label class="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 6 6"/></svg>
+          <input type="search" aria-label="搜尋著作" placeholder="搜尋題名、作者、會議或年份">
+        </label>
+      </div>
+      <p class="note">* 通訊作者　<span id="result" role="status"></span></p>
+      <ol id="papers">
+        <li data-type="j">
+          <div class="stamp">待刊<small>期刊</small></div>
+          <div lang="en"><h3>Lightweight Cache Buffer Management and Data Allocation Strategy for Enhancing Read/Write Latency in SSDs</h3>
+            <p>Li-Lung Hsieh, Qi-Cheng Wu, <b>Yu-Pei Liang</b><sup aria-label="通訊作者">*</sup></p>
+            <p class="venue">ACM Transactions on Storage (TOS) · Accepted </p>
+          </div>
+        </li>
+        <li data-type="j">
+          <div class="stamp">TCAD<small>期刊</small></div>
+          <div lang="en"><h3>Leveraging Open-Channel SSDs for Enhanced Deep Learning Recommendation Model Performance</h3>
+            <p>Yi-Chao Shih, Zi-Ming Huang, Shang-Hung Ti, Tsung Tai Yeh, Shuo-Han Chen, <b>Yu-Pei Liang</b>, Tseng-Yi Chen</p>
+            <p class="venue">IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD) </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2026<small>研討會</small></div>
+          <div lang="en"><h3>Wear-Aware Dynamic Zone Mapping for Lifetime Enhancement in Zoned Namespace SSDs</h3>
+            <p>Cheng-Zhi Hou, Ya-Lun Chung, Shuo-Han Chen, <b>Yu-Pei Liang</b>, Wei-Kuan Shih, Yuan-Hao Chang</p>
+            <p class="venue">NVMSA · IEEE Non-Volatile Memory Systems and Applications Symposium <a class="award" href="#two">Outstanding Paper Award</a></p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2025<small>研討會</small></div>
+          <div lang="en"><h3>A Hybrid Compaction and Wear-Leveling Framework for LSM-tree on ZNS SSDs</h3>
+            <p>Yi-Chang Zhang, Yu-Chen Huang, Chia-Yu Yeh, Yu-Ting Lo, <b>Yu-Pei Liang</b><sup aria-label="通訊作者">*</sup></p>
+            <p class="venue">RACS · ACM International Conference on Research in Adaptive and Convergent Systems </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2025<small>研討會</small></div>
+          <div lang="en"><h3>Leveraging NVRAM to Improve Read Performance of LSM-tree in Hybrid Storage Systems</h3>
+            <p>Yi-Hua Chen, <b>Yu-Pei Liang</b><sup aria-label="通訊作者">*</sup>, Shou-Han Chen, Tse-Wei Lee, Wei-Kuan Shih, Yuan-Hao Chang</p>
+            <p class="venue">RACS · ACM International Conference on Research in Adaptive and Convergent Systems <a class="award" href="#two">Best Paper Award</a></p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2025<small>研討會</small></div>
+          <div lang="en"><h3>Mitigating the Write-amplification effect of large-scale semi-external graphs on SMR drives</h3>
+            <p>Yi-Syuan Lin, Qi-Cheng Wu, Chih-Xuan Shen, <b>Yu-Pei Liang</b><sup aria-label="通訊作者">*</sup>, Wei-Kuan Shih, Yuan-Hao Chang</p>
+            <p class="venue">RACS · ACM International Conference on Research in Adaptive and Convergent Systems </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2025<small>研討會</small></div>
+          <div lang="en"><h3>Codeword-Aware Data Mapping for Efficient JPEG Decoding on Skyrmion Racetrack Memory</h3>
+            <p>Wan-Siang Wu, Yu-Ting Huang, Yu-Rou Shen, <b>Yu-Pei Liang</b><sup aria-label="通訊作者">*</sup></p>
+            <p class="venue">APCCAS · IEEE Asia Pacific Conference on Circuits and Systems </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2025<small>研討會</small></div>
+          <div lang="en"><h3>Facilitating the Merging Process of Pull Requests in Automated-Testing Robot Framework</h3>
+            <p>Zhen-Yang Guo, Shuo-Han Chen, Andrew Garland, Wei-Hao Chen, <b>Yu-Pei Liang</b>, Chuan-Ming Liu</p>
+            <p class="venue">COMPSAC · IEEE Computer Society Annual International Computers, Software and Applications Conference </p>
+          </div>
+        </li>
+        <li data-type="j">
+          <div class="stamp">2024<small>期刊</small></div>
+          <div lang="en"><h3>A one-dimensional depthwise separable convolutional neural network for bearing fault diagnosis implemented on FPGA</h3>
+            <p><b>Yu-Pei Liang</b>, Hao Chen, Ching-Che Chung</p>
+            <p class="venue">Sensors 24(23), 7831 </p>
+          </div>
+        </li>
+        <li data-type="j">
+          <div class="stamp">2024<small>期刊</small></div>
+          <div lang="en"><h3>Implementation of Lightweight Convolutional Neural Networks with an Early Exit Mechanism Utilizing 40 nm CMOS Process for Fire Detection in Unmanned Aerial Vehicles</h3>
+            <p><b>Yu-Pei Liang</b>, Chen-Ming Chang, Ching-Che Chung</p>
+            <p class="venue">Sensors 24(7), 2265 </p>
+          </div>
+        </li>
+        <li data-type="j">
+          <div class="stamp">2024<small>期刊</small></div>
+          <div lang="en"><h3>A low-power hierarchical CNN hardware accelerator for bearing fault diagnosis</h3>
+            <p><b>Yu-Pei Liang</b>, Yao-Shun Hsu, Ching-Che Chung</p>
+            <p class="venue">IEEE Transactions on Instrumentation and Measurement (TIM) 73, 1–11 </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2024<small>研討會</small></div>
+          <div lang="en"><h3>Selective Data Protection for Energy-Efficient Deep Neural Network Inference in Intermittent IoT Systems</h3>
+            <p>Jun-Yi Liu, <b>Yu-Pei Liang</b><sup aria-label="通訊作者">*</sup></p>
+            <p class="venue">SenSys · ACM Conference on Embedded Networked Sensor Systems </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2024<small>研討會</small></div>
+          <div lang="en"><h3>Optimizing N-Degree Union Problems in Graph Data Processing for Enhancing the Efficiency of Dynamic Graphs</h3>
+            <p>Yi-Hua Chen, Pin-Jung Chen, <b>Yu-Pei Liang</b><sup aria-label="通訊作者">*</sup>, Yuan-Hao Chang, Wei-Kuan Shih</p>
+            <p class="venue">APCCAS · IEEE Asia Pacific Conference on Circuits and Systems </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2024<small>研討會</small></div>
+          <div lang="en"><h3>Enabling a deleted-key-value-Aware Garbage Collection Strategy for LSM-Tree on OCSSD</h3>
+            <p>Zih-Cing Pan, Yi-Chao Shih, Xin Liu, <b>Yu-Pei Liang</b><sup aria-label="通訊作者">*</sup>, Yuan-Hao Chang, Wei-Kuan Shih</p>
+            <p class="venue">APCCAS · IEEE Asia Pacific Conference on Circuits and Systems </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2024<small>研討會</small></div>
+          <div lang="en"><h3>A Distributed Database System Research based on the Three-tier Non-Volatile Memory Storage Architecture</h3>
+            <p>Mei-Chi Wang, <b>Yu-Pei Liang</b><sup aria-label="通訊作者">*</sup></p>
+            <p class="venue">ICKII · IEEE International Conference on Knowledge Innovation and Invention </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2024<small>研討會</small></div>
+          <div lang="en"><h3>OC-DLRM: Minimizing the I/O Traffic of DLRM Between Main Memory and OCSSD</h3>
+            <p>Shang-Hung Ti, Tseng-Yi Chen, Tsung Tai Yeh, Shuo-Han Chen, <b>Yu-Pei Liang</b></p>
+            <p class="venue">DATE · Design, Automation and Test in Europe Conference </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2024<small>研討會</small></div>
+          <div lang="en"><h3>Bridging DNA Storage and Computation: An Integrated Framework for Efficient Biomolecular Data Management</h3>
+            <p>Yi-Syuan Lin, <b>Yu-Pei Liang</b><sup aria-label="通訊作者">*</sup>, Yuan-Hao Chang, Wei-Kuan Shih</p>
+            <p class="venue">SAC · ACM Symposium on Applied Computing </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2024<small>研討會</small></div>
+          <div lang="en"><h3>A low-power convolutional neural network implemented in 40-nm CMOS technology for bearing fault diagnosis</h3>
+            <p><b>Yu-Pei Liang</b>, Hui-Hsuan Chang, Ching-Che Chung</p>
+            <p class="venue">VLSI-TSA · International VLSI Symposium on Technology, Systems and Applications </p>
+          </div>
+        </li>
+        <li data-type="j">
+          <div class="stamp">2023<small>期刊</small></div>
+          <div lang="en"><h3>A multiplier-free convolution neural network hardware accelerator for real-time bearing condition detection of CNC machinery</h3>
+            <p><b>Yu-Pei Liang</b>, Ming-You Hung, Ching-Che Chung</p>
+            <p class="venue">Sensors 23(23), 9437 </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2023<small>研討會</small></div>
+          <div lang="en"><h3>HF-Dedupe: Hierarchical Fingerprint Scheme for High Efficiency Data Deduplication on Flash-based Storage Systems</h3>
+            <p>Kai-Ting Weng, Yun-Shan Hsieh, Yen-Ting Chen, <b>Yu-Pei Liang</b>, Yuan-Hao Chang, Po-Chun Huang, Wei-Kuan Shih</p>
+            <p class="venue">ICCAD · ACM/IEEE International Conference on Computer-Aided Design </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2023<small>研討會</small></div>
+          <div lang="en"><h3>Adaptive Mode-Switching for Write-amplification Reduction of SMR Disks</h3>
+            <p>Yi Syuan Lin, <b>Yu-Pei Liang</b><sup aria-label="通訊作者">*</sup>, Yu-Shan Yen, Yen-Ting Chen, Wei-Kuan Shih, Yuan-Hao Chang</p>
+            <p class="venue">ISOCC · International SoC Conference </p>
+          </div>
+        </li>
+        <li data-type="j">
+          <div class="stamp">2023<small>期刊</small></div>
+          <div lang="en"><h3>FSIMR: File-system-aware Data Management for Interlaced Magnetic Recording</h3>
+            <p>Yi-Han Lien, Yen-Ting Chen, Yuan-Hao Chang, <b>Yu-Pei Liang</b><sup aria-label="通訊作者">*</sup>, Wei-Kuan Shih</p>
+            <p class="venue">ACM Transactions on Embedded Computing Systems (TECS) 22(5s), 1–18 </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2023<small>研討會</small></div>
+          <div lang="en"><h3>FSIMR: File-system-aware Data Management for Interlaced Magnetic Recording</h3>
+            <p>Yi-Han Lien, Yen-Ting Chen, Yuan-Hao Chang, <b>Yu-Pei Liang</b>, Wei-Kuan Shih</p>
+            <p class="venue">CODES+ISSS · ACM/IEEE International Conference on Hardware/Software Codesign and System Synthesis · Journal Track (ACM TECS) </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2023<small>研討會</small></div>
+          <div lang="en"><h3>Sky-NN: Enabling Efficient Neural Network Data Processing with Skyrmion Racetrack Memory</h3>
+            <p>Yong-Cheng Liao, Shuo-Han Chen, Yuan-Hao Chang, <b>Yu-Pei Liang</b></p>
+            <p class="venue">ISLPED · ACM/IEEE International Symposium on Low Power Electronics and Design </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2023<small>研討會</small></div>
+          <div lang="en"><h3>Lightweight CNN hardware accelerator using the ternary quantization method for fault diagnosis of CNC machinery</h3>
+            <p>Ching-Che Chung, <b>Yu-Pei Liang</b>, Jo-Chen Huang</p>
+            <p class="venue">ICCE-TW · IEEE International Conference on Consumer Electronics – Taiwan </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2023<small>研討會</small></div>
+          <div lang="en"><h3>A binary weight convolutional neural network hardware accelerator for analysis faults of the CNC machinery on FPGA</h3>
+            <p>Ching-Che Chung, <b>Yu-Pei Liang</b>, Chen-Ming Chang</p>
+            <p class="venue">VLSITSADAT · International VLSI Symposium on Technology, Systems and Applications </p>
+          </div>
+        </li>
+        <li data-type="j">
+          <div class="stamp">2023<small>期刊</small></div>
+          <div lang="en"><h3>CNN Hardware Accelerator for Real-Time Bearing Fault Diagnosis</h3>
+            <p>Ching-Che Chung, <b>Yu-Pei Liang</b>, Hong-Jin Jiang</p>
+            <p class="venue">Sensors 23(13), 5897 </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2023<small>研討會</small></div>
+          <div lang="en"><h3>Skyrmion Vault: Maximizing Skyrmion Lifespan for Enabling Low-Power Skyrmion Racetrack Memory</h3>
+            <p>Syue-Wei Lu, Shuo-Han Chen, <b>Yu-Pei Liang</b>, Yuan-Hao Chang, Kang Wang, Tseng-Yi Chen, Wei-Kuan Shih</p>
+            <p class="venue">ASP-DAC · Asia and South Pacific Design Automation Conference </p>
+          </div>
+        </li>
+        <li data-type="j">
+          <div class="stamp">2022<small>期刊</small></div>
+          <div lang="en"><h3>Planting Fast-growing Forest by Leveraging the Asymmetric Read/Write Latency of NVRAM-based Systems</h3>
+            <p><b>Yu-Pei Liang</b>, Tseng-Yi Chen, Yuan-Hao Chang, Yi-Da Huang, Wei-Kuan Shih</p>
+            <p class="venue">IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD) 41(10), 3304–3317 </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2022<small>研討會</small></div>
+          <div lang="en"><h3>On Minimizing the Read Latency of Flash Memory to Preserve Inter-Tree Locality in Random Forest</h3>
+            <p>Yu-Cheng Lin, <b>Yu-Pei Liang</b><sup aria-label="通訊作者">*</sup>, Tseng-Yi Chen, Yuan-Hao Chang, Shuo-Han Chen, Wei-Kuan Shih</p>
+            <p class="venue">ICCAD · ACM/IEEE International Conference on Computer-Aided Design </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2022<small>研討會</small></div>
+          <div lang="en"><h3>SACS: A Self-Adaptive Checkpointing Strategy for Microkernel-Based Intermittent Systems</h3>
+            <p>Yen-Ting Chen, Han-Xiang Liu, Yuan-Hao Chang, <b>Yu-Pei Liang</b>, Wei-Kuan Shih</p>
+            <p class="venue">ISLPED · ACM/IEEE International Symposium on Low Power Electronics and Design </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2022<small>研討會</small></div>
+          <div lang="en"><h3>Minimizing Age-of-Information of NVRAM-based Intermittent Systems</h3>
+            <p>Hung-Yu Lin, <b>Yu-Pei Liang</b>, Shuo-Han Chen, Yuan-Hao Chang, Tseng-Yi Chen, Wei-Kuan Shih</p>
+            <p class="venue">NVMSA · IEEE Non-Volatile Memory Systems and Applications Symposium </p>
+          </div>
+        </li>
+        <li data-type="j">
+          <div class="stamp">2022<small>期刊</small></div>
+          <div lang="en"><h3>How to Enable Index Scheme for Reducing the Writing Cost of DNA Storage on Insertion and Deletion</h3>
+            <p>Yi-Syuan Lin, <b>Yu-Pei Liang</b>, Tseng-Yi Chen, Yuan-Hao Chang, Shuo-Han Chen, Hsin-Wen Wei, Wei-Kuan Shih</p>
+            <p class="venue">ACM Transactions on Embedded Computing Systems (TECS) </p>
+          </div>
+        </li>
+        <li data-type="j">
+          <div class="stamp">2021<small>期刊</small></div>
+          <div lang="en"><h3>Enabling Write-reduction Multiversion Scheme with Efficient Dual-range Query over NVRAM</h3>
+            <p>I-Ju Wang, <b>Yu-Pei Liang</b>, Tseng-Yi Chen, Yuan-Hao Chang, Po-Chun Chen, Hsin-Wen Wei, Wei-Kuan Shih</p>
+            <p class="venue">IEEE Transactions on Very Large Scale Integration (VLSI) Systems 29(6), 1244–1256 </p>
+          </div>
+        </li>
+        <li data-type="j">
+          <div class="stamp">2021<small>期刊</small></div>
+          <div lang="en"><h3>Facilitating External Merge Sort on SMR-based Large-Scale Storage Systems</h3>
+            <p>Chih-Hsuan Chen, Shuo-Han Chen, Tseng-Yi Chen, <b>Yu-Pei Liang</b>, Wei-Kuan Shih, Tsan-sheng Hsu</p>
+            <p class="venue">Future Generation Computer Systems 116, 333–348 </p>
+          </div>
+        </li>
+        <li data-type="j">
+          <div class="stamp">2021<small>期刊</small></div>
+          <div lang="en"><h3>A cache consolidation design of MLC STT-RAM for energy efficiency enhancement on cyber-physical systems</h3>
+            <p><b>Yu-Pei Liang</b>, Shuo-Han Chen, Yuan-Hao Chang, Yun-Fei Liu, Hsin-Wen Wei, Wei-Kuan Shih</p>
+            <p class="venue">ACM SIGAPP Applied Computing Review 21(1), 37–49 </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2021<small>研討會</small></div>
+          <div lang="en"><h3>Exploring Skyrimon Racetrack Memory for High Performance Full-Nonvolatile FTL</h3>
+            <p>Ya-Hui Yang, <b>Yu-Pei Liang</b>, Cheng-Hsiang Tseng, Shuo-Han Chen</p>
+            <p class="venue">NVMSA · IEEE Non-Volatile Memory Systems and Applications Symposium </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2021<small>研討會</small></div>
+          <div lang="en"><h3>Brief Industry Paper: An Energy-Reduction On-Chip Memory Management for Intermittent Systems</h3>
+            <p><b>Yu-Pei Liang</b>, Yu-Ting Fang, Shuo-Han Chen, Yen-Ting Chen, Tseng-Yi Chen, Wei-Lin Wang, Wei-Kuan Shih, Yuan-Hao Chang</p>
+            <p class="venue">RTAS · Real-Time and Embedded Technology and Applications Symposium </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2021<small>研討會</small></div>
+          <div lang="en"><h3>Eco-feller: Minimizing the Energy Consumption of Random Forest Algorithm by an Eco-pruning Strategy over MLC NVRAM</h3>
+            <p><b>Yu-Pei Liang</b>, Yung-Han Hsu, Tseng-Yi Chen, Shuo-Han Chen, Hsin-Wen Wei, Tsan-sheng Hsu, Wei-Kuan Shih</p>
+            <p class="venue">DAC · ACM/IEEE Design Automation Conference </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2021<small>研討會</small></div>
+          <div lang="en"><h3>Facilitating the Efficiency of Secure File Data and Metadata Deletion on SMR-based Ext4 File System</h3>
+            <p>Ping-Xiang Chen, Shuo-Han Chen, Yuan-Hao Chang, <b>Yu-Pei Liang</b>, Wei-Kuan Shih</p>
+            <p class="venue">ASP-DAC · Asia and South Pacific Design Automation Conference </p>
+          </div>
+        </li>
+        <li data-type="j">
+          <div class="stamp">2020<small>期刊</small></div>
+          <div lang="en"><h3>B*-sort: Enabling Write-once Sorting Algorithm for Byte-addressable Non-volatile Memory</h3>
+            <p><b>Yu-Pei Liang</b>, Tseng-Yi Chen, Yuan-Hao Chang, Shuo-Han Chen, Hsin-Wen Wei, Wei-Kuan Shih</p>
+            <p class="venue">IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD) 39(12), 4549–4562 </p>
+          </div>
+        </li>
+        <li data-type="j">
+          <div class="stamp">2020<small>期刊</small></div>
+          <div lang="en"><h3>DSTL: A Demand-based Shingled Translation Layer for Enabling Adaptive Address Mapping on SMR Drives</h3>
+            <p>Yi-Jing Chuang, Shuo-Han Chen, Yuan-Hao Chang, <b>Yu-Pei Liang</b>, Hsin-Wen Wei, Wei-Kuan Shih</p>
+            <p class="venue">ACM Transactions on Embedded Computing Systems (TECS) 19(4), 25:1–25:21 </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2020<small>研討會</small></div>
+          <div lang="en"><h3>Enabling a B+-tree-based Data Management Scheme for Key-value Store over SMR-based SSHD</h3>
+            <p><b>Yu-Pei Liang</b>, Tseng-Yi Chen, Ching-Ho Chi, Hsin-Wen Wei, Wei-Kuan Shih</p>
+            <p class="venue">DAC · ACM/IEEE Design Automation Conference </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2020<small>研討會</small></div>
+          <div lang="en"><h3>Reinforcing the Energy Efficiency of Cyber-Physical Systems via Direct and Split Cache Consolidation on MLC STT-RAM</h3>
+            <p>Shuo-Han Chen, <b>Yu-Pei Liang</b>, Yuan-Hao Chang, Yun-Fei Liu, Chun-Feng Wu, Hsin-Wen Wei, Wei-Kuan Shih</p>
+            <p class="venue">SAC · ACM Symposium on Applied Computing </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2020<small>研討會</small></div>
+          <div lang="en"><h3>Boosting the Profitability of NVRAM-based Storage Devices via the Concept of Dual-Chunking Data Deduplication</h3>
+            <p>Shuo-Han Chen, <b>Yu-Pei Liang</b>, Yuan-Hao Chang, Hsin-Wen Wei, Wei-Kuan Shih</p>
+            <p class="venue">ASP-DAC · Asia and South Pacific Design Automation Conference </p>
+          </div>
+        </li>
+        <li data-type="j">
+          <div class="stamp">2019<small>期刊</small></div>
+          <div lang="en"><h3>Mitigating write amplification issue of SMR drives via the design of sequential-write-constrained cache</h3>
+            <p><b>Yu-Pei Liang</b>, Shuo-Han Chen, Yuan-Hao Chang, Yong-Chin Lin, Hsin-Wen Wei, Wei-Kuan Shih</p>
+            <p class="venue">Journal of Systems Architecture (JSA) 99, 101634 </p>
+          </div>
+        </li>
+        <li data-type="j">
+          <div class="stamp">2019<small>期刊</small></div>
+          <div lang="en"><h3>Enabling Sequential-write-constrained B+-tree Index Scheme to Upgrade Shingled Magnetic Recording Storage Performance</h3>
+            <p><b>Yu-Pei Liang</b>, Tseng-Yi Chen, Yuan-Hao Chang, Shuo-Han Chen, Kam-Yiu Lam, Wei-Hsin Li, Wei-Kuan Shih</p>
+            <p class="venue">ACM Transactions on Embedded Computing Systems (TECS) 18(5s), 66:1–66:20 </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2019<small>研討會</small></div>
+          <div lang="en"><h3>Enabling Sequential-write-constrained B+-tree Index Scheme to Upgrade Shingled Magnetic Recording Storage Performance</h3>
+            <p><b>Yu-Pei Liang</b>, Tseng-Yi Chen, Yuan-Hao Chang, Shuo-Han Chen, Kam-Yiu Lam, Wei-Hsin Li, Wei-Kuan Shih</p>
+            <p class="venue">CODES+ISSS · ACM/IEEE International Conference on Hardware/Software Codesign and System Synthesis · Journal Track (ACM TECS) </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2019<small>研討會</small></div>
+          <div lang="en"><h3>Rethinking Last-level-cache Write-back Strategy for MLC STT-RAM Main Memory with Asymmetric Write Energy</h3>
+            <p><b>Yu-Pei Liang</b>, Tseng-Yi Chen, Yuan-Hao Chang, Shuo-Han Chen, Pei-Yu Chen, Wei-Kuan Shih</p>
+            <p class="venue">ISLPED · ACM/IEEE International Symposium on Low Power Electronics and Design </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2019<small>研討會</small></div>
+          <div lang="en"><h3>Facilitate External Sorting for Large-scale Storage On Shingled Magnetic Recording Drives</h3>
+            <p><b>Yu-Pei Liang</b><sup aria-label="通訊作者">*</sup>, Min-Hong Shen, Yi-Han Lien, Wei-Kuan Shih</p>
+            <p class="venue">FICC · Future of Information and Communications Conference </p>
+          </div>
+        </li>
+        <li data-type="j">
+          <div class="stamp">2018<small>期刊</small></div>
+          <div lang="en"><h3>An Erase Efficiency Boosting Strategy for 3D Charge Trap NAND Flash</h3>
+            <p>Shuo-Han Chen, Yuan-Hao Chang, <b>Yu-Pei Liang</b>, Hsin-Wen Wei, Wei-Kuan Shih</p>
+            <p class="venue">IEEE Transactions on Computers (TC) 67(9), 1246–1258 </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2017<small>研討會</small></div>
+          <div lang="en"><h3>Enabling High-Resolution Video Support for the Next-Generation Internet-Connected Display</h3>
+            <p><b>Yu-Pei Liang</b><sup aria-label="通訊作者">*</sup>, Shuo-Han Chen, Yi-Han Lien, Tseng-Yi Chen, Heng-Yin Chen, Wei-Kuan Shih</p>
+            <p class="venue">CyberSciTech · IEEE Cyber Science and Technology Congress </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2017<small>研討會</small></div>
+          <div lang="en"><h3>Demo Abstract: A Wireless Sensor Network Simulator Focuses on Imitating Wireless Charging Vehicle</h3>
+            <p>Shuo-Han Chen, <b>Yu-Pei Liang</b>, Chi-Heng Lee, I-Ju Wang, Wei-Kuan Shih</p>
+            <p class="venue">IPSN · International Conference on Information Processing in Sensor Networks </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2017<small>研討會</small></div>
+          <div lang="en"><h3>Folding State Recognition for Multi-Foldable Mobile Devices</h3>
+            <p>Shuo-Han Chen, <b>Yu-Pei Liang</b>, Yen-Ting Chen, Pei-Yu Chen, Heng-Yin Chen, Wei-Kuan Shih</p>
+            <p class="venue">SoutheastCon · IEEE SoutheastCon </p>
+          </div>
+        </li>
+        <li data-type="c">
+          <div class="stamp">2016<small>研討會</small></div>
+          <div lang="en"><h3>Improving the Local Disk Cover Algorithm for Placing Relay Nodes in a Wireless Sensor Network</h3>
+            <p>Shuo-Han Chen, Yen-Ting Chen, <b>Yu-Pei Liang</b>, Yong-Ching Lin, Heng-Yin Chen, Wei-Kuan Shih</p>
+            <p class="venue">CTS · International Conference on Collaboration Technologies and Systems </p>
+          </div>
+        </li>
+      </ol>
+      <button id="more" hidden aria-controls="papers"></button>
+    </div>
+  </section>
+  <section id="two">
+    <div class="inner">
+      <h2>榮譽 <span lang="en">Honors</span></h2>
+      <ul class="timeline">
+		<li><span>2026</span><div>IEEE Tainan Section Best Young Professional Member Award</div></li>
+        <li><span>2026</span><div>IEEE NVMSA Outstanding Paper Award</div></li>
+        <li><span>2026</span><div>國立中正大學 114 學年度評鑑績優教師</div></li>
+        <li><span>2025</span><div>國立中正大學工學院 114 年優秀論文獎</div></li>
+        <li><span>2025</span><div>ACM RACS Best Paper Award</div></li>
+        <li><span>2025</span><div>國立中正大學 114 學年度青年學者獎</div></li>
+        <li><span>2025</span><div>國立中正大學 113-2 學期 EMI 優良課程「數位系統導論」</div></li>
+        <li><span>2025</span><div>國立中正大學 113-1 學期優良課程「數位鑑識概論」</div></li>
+        <li><span>2024</span><div>IEEE ICKII Best Paper Award</div></li>
+        <li><span>2022</span><div>台灣資訊儲存技術協會（TISA）博士論文獎</div></li>
+        <li><span>2021</span><div>科技部博士後研究人員學術研究獎</div></li>
+        <li><span>2020</span><div>IEEE Taipei Section 博士論文獎</div></li>
+        <li><span>2020</span><div>台灣電機電子工程學會（TIEEE）博士論文獎佳作</div></li>
+        <li><span>2020</span><div>資訊學會（IICM）最佳碩、博士論文獎佳作</div></li>
+        <li><span>2020</span><div>獲推薦為中華民國斐陶斐榮譽學會新榮譽會員</div></li>
+        <li><span>2019</span><div>國立清華大學國際訪問獎</div></li>
+        <li><span>2017</span><div>經濟部搶鮮大賽系統整合組優選</div></li>
+        <li><span>2017</span><div>國立清華大學校長獎學金</div></li>
+        <li><span>2016</span><div>經濟部搶鮮大賽系統整合組優選</div></li>
+      </ul>
+    </div>
+  </section>
+  <section id="service">
+    <div class="inner">
+      <h2>學術服務 <span lang="en">Service</span></h2>
+      <h3>IEEE 與國際會議</h3>
+      <ul class="timeline">
+        <li><span>2026</span><div>IEEE NVMSA · Session Chair</div></li>
+        <li><span>2025</span><div>IEEE APCCAS · Special Session Co-organizer</div></li>
+        <li><span>2024</span><div>IEEE Tainan Section Young Professionals · Vice Chair</div></li>
+        <li><span>2024</span><div>IEEE APCCAS · Special Session Co-organizer, Session Chair</div></li>
+        <li><span>2022</span><div>IEEE NVMSA · Publication Chair, Session Chair</div></li>
+      </ul>
+      <h3>期刊審稿</h3>
+      <p>IEEE TCAD、IEEE TETC、ACM TOS、ACM TECS、Journal of Systems Architecture、Sensors</p>
+      <details>
+        <summary>受邀演講</summary>
+        <ul class="timeline">
+        <li><span>2026.05.26</span><div>逢甲大學</div></li>
+        <li><span>2026.05.14</span><div>國立清華大學</div></li>
+        <li><span>2025.12.05</span><div>國立成功大學</div></li>
+        <li><span>2025.06.10</span><div>國立清華大學</div></li>
+        <li><span>2024.12.09</span><div>國立臺灣科技大學</div></li>
+        <li><span>2024.04.25</span><div>International VLSI Symposium on Technology, Systems and Applications (VLSI TSA)</div></li>
+        <li><span>2021.12.24</span><div>國立臺灣大學</div></li>
+        <li><span>2021.06.03</span><div>國立臺北科技大學</div></li>
+        <li><span>2021.03.17</span><div>國立中央大學</div></li>
+      </ul>
+      </details>
+    </div>
+  </section>
+  <section id="three">
+    <div class="inner">
+      <h2>聯絡方式 <span lang="en">Contact</span></h2>
+      <p>國立成功大學資訊工程學系　梁郁珮 助理教授</p>
+      <p>歡迎對記憶體、儲存系統及軟硬體協同設計有興趣的同學來信洽詢加入實驗室。若想討論研究或課業，請先來信預約。</p>
+      <a href="mailto:ypliang@gs.ncku.edu.tw">ypliang@gs.ncku.edu.tw</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="inner">
+    <span lang="en">© Yu-Pei Liang · Adapted from <a href="https://html5up.net/hyperspace">Hyperspace by HTML5 UP</a></span>
+    <a href="#intro">回到頁首 ↑</a>
+  </div>
+</footer>
+<script>
+(() => {
+  const tools = document.querySelector('.tools');
+  const buttons = [...tools.querySelectorAll('button')];
+  const query = tools.querySelector('input');
+  const result = document.getElementById('result');
+  const more = document.getElementById('more');
+  const list = [...document.querySelectorAll('#papers li')];
+  const normalize = s => s.normalize('NFKC').toLowerCase().replace(/[‐‑–—-]/g, ' ');
+  const searchText = list.map(item => normalize(item.innerText));
+  const limit = 6;
+  let kind = 'all', expanded = false;
+  function update() {
+    const words = normalize(query.value.trim()).split(/\s+/);
+    let count = 0;
+    list.forEach((item, index) => {
+      const matched = (kind === 'all' || item.dataset.type === kind)
+        && words.every(word => searchText[index].includes(word));
+      if (matched) count++;
+      item.hidden = !matched || (!expanded && count > limit);
+    });
+    buttons.forEach(btn => btn.setAttribute('aria-pressed', String(btn.dataset.kind === kind)));
+    const shown = expanded ? count : Math.min(count, limit);
+    result.textContent = count ? '顯示 ' + shown + ' / ' + count + ' 筆' : '找不到符合的著作，請更換關鍵字或類別。';
+    more.hidden = count <= limit;
+    more.textContent = expanded ? '收合著作目錄 ↑' : '顯示其餘 ' + (count-limit) + ' 筆 ↓';
+    more.setAttribute('aria-expanded', String(expanded));
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => {
+    kind = btn.dataset.kind;
+    expanded = false;
+    update();
+  }));
+  query.addEventListener('input', () => { expanded = Boolean(query.value.trim()); update(); });
+  more.addEventListener('click', () => {
+    expanded = !expanded;
+    update();
+    if (!expanded) document.getElementById('one').scrollIntoView();
+  });
+  tools.hidden = false;
+  update();
+  const links = [...document.querySelectorAll('nav a')];
+  const sections = links.map(link => document.querySelector(link.hash));
+  function setCurrent() {
+    const bottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+    let current = 0;
+    sections.forEach((section, i) => { if (section.getBoundingClientRect().top <= 100) current = i; });
+    if (bottom) current = sections.length - 1;
+    links.forEach((link, i) => {
+      if (i === current) link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', setCurrent, {passive:true});
+  window.addEventListener('resize', setCurrent);
+  window.addEventListener('load', setCurrent);
+  setCurrent();
+})();
+</script>
+</body>
 </html>
-
